@@ -1,0 +1,472 @@
+modulepreload
+use-credentials
+react.element
+react.fragment
+react.strict_mode
+react.profiler
+react.provider
+react.context
+react.forward_ref
+react.suspense
+setState(...): takes an object of state variables to update or a function which returns an object of state variables.
+Objects are not valid as a React child (found: 
+[object Object]
+object with keys {
+). If you meant to render a collection of children, use an array instead.
+act(...) is not supported in production builds of React.
+React.Children.only expected to receive a single React element child.
+React.cloneElement(...): The argument must be a React element, but you passed 
+forceFrameRate takes a positive int between 0 and 125, forcing frame rates higher than 125 fps is not supported
+ for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+children dangerouslySetInnerHTML defaultValue defaultChecked innerHTML suppressContentEditableWarning suppressHydrationWarning style
+acceptCharset
+accept-charset
+contentEditable
+externalResourcesRequired
+preserveAlpha
+allowFullScreen async autoFocus autoPlay controls default defer disabled disablePictureInPicture disableRemotePlayback formNoValidate hidden loop noModule noValidate open playsInline readOnly required reversed scoped seamless itemScope
+xlink:actuate xlink:arcrole xlink:role xlink:show xlink:title xlink:type
+react.suspense_list
+react.offscreen
+DehydratedFragment
+TracingMarker
+foreignObject
+annotation-xml
+color-profile
+font-face-src
+font-face-uri
+font-face-format
+font-face-name
+missing-glyph
+onClickCapture
+onDoubleClick
+onDoubleClickCapture
+onMouseDownCapture
+onMouseMoveCapture
+onMouseUpCapture
+mousedown mouseup touchcancel touchend touchstart auxclick dblclick pointercancel pointerdown pointerup dragend dragstart drop compositionend compositionstart keydown keypress keyup input textInput copy cut paste click change contextmenu reset submit
+gotpointercapture
+lostpointercapture
+pointercancel
+selectionchange
+compositionstart
+compositionend
+compositionupdate
+fullscreenchange
+clipboardData
+CompositionEvent
+datetime-local
+onpropertychange
+selectionStart
+AnimationIteration
+AnimationStart
+TransitionEnd
+AnimationEvent
+TransitionEvent
+animationiteration
+animationstart
+transitionend
+abort auxClick cancel canPlay canPlayThrough click close contextMenu copy cut drag dragEnd dragEnter dragExit dragLeave dragOver dragStart drop durationChange emptied encrypted ended error gotPointerCapture input invalid keyDown keyPress keyUp load loadedData loadedMetadata loadStart lostPointerCapture mouseDown mouseMove mouseOut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel touchEnd touchStart volumeChange scroll toggle touchMove waiting wheel
+onAnimationEnd
+onAnimationIteration
+onAnimationStart
+onTransitionEnd
+onPointerEnter
+onPointerLeave
+change click focusin focusout input keydown keyup selectionchange
+focusout contextmenu dragend focusin keydown keyup mousedown mouseup selectionchange
+onBeforeInput
+onCompositionEnd
+compositionend focusout keydown keypress keyup mousedown
+onCompositionStart
+compositionstart focusout keydown keypress keyup mousedown
+onCompositionUpdate
+compositionupdate focusout keydown keypress keyup mousedown
+abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting
+cancel close invalid load scroll toggle
+unknown-event
+_reactListening
+__reactFiber$
+__reactProps$
+__reactContainer$
+__reactEvents$
+__reactListeners$
+__reactHandles$
+dangerouslySetInnerHTML
+suppressContentEditableWarning
+suppressHydrationWarning
+<script><\/script>
+ react-mount-point-unstable 
+18.3.1-next-f1338f8080-20240426
+resolveKeyframes
+onPanSessionStart
+onViewportEnter
+onViewportLeave
+transformTemplate
+onBeforeLayoutMeasure
+onAnimationComplete
+onMeasureDragConstraints
+onDirectionLock
+onDragTransitionEnd
+globalTapTarget
+@emotion/is-prop-valid
+motionComponentSymbol
+framerAppearId
+data-framer-portal-id
+transformPerspective
+stroke-dashoffset
+stroke-dasharray
+strokeDashoffset
+strokeDasharray
+baseFrequency
+diffuseConstant
+kernelUnitLength
+limitingConeAngle
+specularConstant
+specularExponent
+gradientTransform
+beforeChildren
+AnimationComplete
+animationComplete
+borderTopLeftRadius
+borderTopRightRadius
+borderBottomLeftRadius
+borderBottomRightRadius
+projectionFrame
+LayoutMeasure
+projectionUpdate
+animationStart
+BeforeLayoutMeasure
+preserve-aspect
+:focus-visible
+(prefers-reduced-motion)
+LayoutAnimationStart
+LayoutAnimationComplete
+renderRequest
+Jyotirlinga Shivaay Mahakaleshwar Infra Pvt. Ltd.
+Registered Vendor of PM Surya Ghar Muft Bijli Yojana
+Beside New Rajdhani Kirana, 2nd Floor, Near Rajiv Nagar Thana, Ashiyana Digha Road, Patna, Bihar
+Installations across Patna — Domestic + Commercial
+jyotirlinga.priyanka@gmail.com
+Hello JSMI Team, I want complete information regarding Solar Panel Installation under PM Surya Ghar Muft Bijli Yojana. Please share subsidy, pricing, finance, installation process and site visit details.
+Tata Power Solar
+Voter ID Card
+Latest Electricity Bill
+Bank Passbook copy or Cancelled Cheque
+Bank account linked with Aadhaar (required for subsidy transfer)
+₹1,800 – ₹2,500 / month
+₹2,500 – ₹3,300 / month
+₹3,300 – ₹4,200 / month
+₹4,200 – ₹5,000 / month
+₹5,000 – ₹5,800 / month
+₹5,800 – ₹6,700 / month
+₹6,700 – ₹7,500 / month
+₹7,500+ / month
+Punjab National Bank
+State Bank of India
+Bank of Maharashtra
+Union Bank of India
+Bank of Baroda
+Loan facility available with 7 government bank partners
+100% finance available for select solar company systems
+EMI options starting from ₹2,000 per month
+Subsidy disbursed directly to your Aadhaar-linked bank account
+Jyotirlinga Shivaay Mahakaleshwar Infra Pvt Ltd
+31st March 2026
+Shivram Bikkina, Chief – Solar Rooftop Business
+Free Site Visit
+Our team inspects your rooftop, shading and sanctioned load to design the right system.
+System Design & Quotation
+You receive a capacity recommendation with transparent pricing and expected generation.
+Subsidy & Loan Paperwork
+We handle your PM Surya Ghar Yojana subsidy application and bank loan documentation.
+Certified technicians mount panels, inverter and metering with full safety compliance.
+Net-Metering & Commissioning
+We coordinate with the discom for net-meter installation and grid connection.
+Subsidy Credit & Handover
+Subsidy is credited to your account and the system is handed over with warranty documents.
+What is the PM Surya Ghar Muft Bijli Yojana?
+It is the Central Government scheme that gives households a direct subsidy for installing rooftop solar — up to ₹78,000 for systems of 3 kW and above — with the goal of free or heavily reduced electricity bills.
+How much subsidy will I get?
+Subsidy is ₹30,000 for a 1 kW system, ₹60,000 for a 2 kW system, and a flat ₹78,000 for any system between 3 kW and 10 kW.
+Which documents are needed for the subsidy?
+Aadhaar Card, Voter ID Card, PAN Card, your latest electricity bill, and a bank passbook copy or cancelled cheque. Your bank account must be linked with Aadhaar for the subsidy to be credited.
+Is loan financing available?
+Yes. JSMI has tie-ups with Punjab National Bank, State Bank of India, Canara Bank, Indian Bank, Bank of Maharashtra, Union Bank of India and Bank of Baroda, with EMIs available from ₹2,000/month. 100% financing is available for select solar systems.
+What warranty do the solar panels carry?
+Panels are backed by a 25 to 30 year performance warranty, in line with manufacturer standards from our partner brands.
+Which brands does JSMI install?
+JSMI is an authorised Tata Power Solar channel partner and also works with Havells, Luminous, Adani Power, Waaree and Loom Solar.
+bg-navy-900/85 backdrop-blur-xl shadow-glass
+bg-transparent
+container-px mx-auto max-w-7xl flex items-center justify-between py-3
+flex items-center gap-3 shrink-0
+/assets/brand/logo.png
+h-11 w-11 rounded-full
+font-display font-bold text-ice-50 tracking-wide text-lg
+text-electric-400 font-normal text-sm hidden sm:inline
+hidden lg:flex items-center gap-7 text-sm font-medium text-ice-100/90
+hover:text-electric-300 transition-colors
+hidden lg:flex items-center gap-3
+hidden xl:inline text-sm font-semibold text-ice-50 hover:text-electric-300 transition-colors
+text-sm font-semibold text-ice-50 hover:text-electric-300 transition-colors
+rounded-full bg-sun-500 hover:bg-sun-600 text-white text-sm font-semibold px-5 py-2.5 shadow-glow-sun transition-colors
+lg:hidden text-ice-50 p-2
+aria-expanded
+lg:hidden overflow-hidden bg-navy-900/95 backdrop-blur-xl
+container-px py-4 flex flex-col gap-4 text-ice-100
+block py-1 text-base
+inline-block rounded-full bg-sun-500 text-white text-sm font-semibold px-5 py-2.5 mt-1
+block py-1 text-sm text-ice-100/80
+relative min-h-[100svh] flex items-end overflow-hidden bg-navy-950
+/assets/installations/install-5.jpg
+JSMI technician inspecting a large commercial rooftop solar installation
+absolute inset-0 h-full w-full object-cover
+absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/70 to-navy-950/20
+absolute inset-0 bg-gradient-to-r from-navy-950/80 via-transparent to-navy-950/40
+absolute inset-0 bg-grid-fade
+relative container-px mx-auto max-w-7xl w-full pb-24 sm:pb-28 pt-40
+font-mono text-xs sm:text-sm tracking-[0.3em] uppercase text-electric-300 mb-5
+max-w-4xl text-3xl sm:text-5xl lg:text-6xl font-bold text-ice-50 leading-[1.15] sm:leading-[1.1] tracking-tight sm:tracking-normal
+JYOTIRLINGA SHIVAAY MAHAKALESHWAR 
+text-gradient
+INFRA PVT LTD
+mt-6 max-w-xl text-base sm:text-lg text-ice-100/80
+. Authorised Tata Power Solar channel partner delivering rooftop solar with government subsidy up to ₹78,000 and EMIs from ₹2,000/month.
+mt-10 flex flex-wrap items-center gap-4
+rounded-full bg-sun-500 hover:bg-sun-600 transition-colors text-white font-semibold px-7 py-3.5 shadow-glow-sun
+Get Free Consultation
+rounded-full glass text-ice-50 font-semibold px-7 py-3.5 hover:bg-white/[0.12] transition-colors
+rounded-full border border-electric-400/40 text-electric-300 font-semibold px-7 py-3.5 hover:bg-electric-500/10 transition-colors
+mt-14 grid grid-cols-3 max-w-lg gap-6 glass rounded-2xl p-5 sm:p-6
+Installations
+Panel Warranty
+font-mono text-xl sm:text-2xl font-semibold text-ice-50
+text-xs text-ice-100/70 mt-1
+bg-navy-900 text-ice-50
+bg-ice-50 text-navy-900
+mx-auto max-w-7xl
+text-electric-300
+text-royal-500
+grid lg:grid-cols-2 gap-14 items-center
+text-3xl sm:text-4xl font-bold leading-tight
+Bihar's growing name in rooftop solar, built on 
+ installations
+mt-6 text-slate-450 leading-relaxed
+) designs and installs rooftop solar systems for homes and businesses across Patna. As an authorised Tata Power Solar channel partner and a registered vendor under the PM Surya Ghar Muft Bijli Yojana, we handle everything from site survey and subsidy paperwork to installation, net-metering and after-sales support — so you move from a high electricity bill to solar ownership without chasing departments yourself.
+mt-8 flex flex-wrap gap-x-8 gap-y-4
+font-mono text-2xl font-semibold text-royal-600
+text-xs text-slate-450 mt-1
+text-xs font-mono uppercase tracking-widest text-slate-450 mb-4
+Brands we work with
+flex flex-wrap gap-3
+rounded-full border border-navy-900/10 bg-white px-4 py-2 text-sm font-medium text-navy-800 shadow-sm
+relative rounded-3xl overflow-hidden shadow-glass
+/assets/installations/install-6.jpg
+JSMI engineer inspecting a commercial rooftop solar array in Patna
+w-full h-[420px] object-cover
+absolute inset-0 bg-gradient-to-t from-navy-950/60 to-transparent
+absolute -bottom-6 -left-6 hidden sm:block rounded-2xl bg-white shadow-glass p-5 max-w-[220px]
+font-mono text-lg font-bold text-sun-500
+Tata Power Solar Authorised Channel Partner Registration
+grid lg:grid-cols-[minmax(0,340px)_1fr] gap-12 items-center
+relative mx-auto
+absolute -inset-3 rounded-[2rem] bg-gradient-to-br from-electric-500/30 to-sun-500/20 blur-xl
+relative rounded-[1.75rem] overflow-hidden border border-white/10 shadow-glass w-[280px] sm:w-[340px]
+/assets/brand/director.jpg
+Director of Jyotirlinga Shivaay Mahakaleshwar Infra Pvt. Ltd.
+w-full h-[380px] object-cover
+text-3xl sm:text-4xl font-bold text-ice-50
+Director's Message
+mt-6 text-ice-100/75 leading-relaxed max-w-xl
+Under the Director's leadership, JSMI is built on a simple commitment: correct system sizing, transparent pricing, complete subsidy paperwork, and installation quality that stands behind its 25–30 year warranty. That commitment guides every rooftop the team takes on across Patna.
+mt-8 h-px w-24 power-line
+mt-6 text-sm text-ice-100/60
+Jyotirlinga Shivaay Mahakaleshwar Infra Pvt. Ltd. — Patna, Bihar
+Residential Rooftop Solar
+Right-sized systems for homes, from 1 kW to 10 kW, matched to your monthly bill.
+Commercial & Industrial Solar
+Large-capacity rooftop arrays for factories, warehouses and commercial buildings.
+PM Surya Ghar Subsidy Assistance
+End-to-end help applying for and receiving your central government subsidy.
+Net-Metering Coordination
+We liaise with the discom to get your net meter installed and connected to the grid.
+Solar Loan & EMI Facilitation
+Bank tie-ups for easy financing, with EMIs starting from ₹2,000 per month.
+Annual Maintenance & Support
+Ongoing panel cleaning, performance checks and after-sales service.
+text-3xl sm:text-4xl font-bold max-w-2xl
+Solar, handled end to end
+mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-6
+group rounded-2xl bg-white border border-navy-900/[0.06] p-7 shadow-sm hover:shadow-glass hover:-translate-y-1 transition-all duration-300
+h-10 w-10 rounded-xl bg-royal-600/10 flex items-center justify-center mb-5 group-hover:bg-sun-500/15 transition-colors
+h-2.5 w-2.5 rounded-full bg-royal-600 group-hover:bg-sun-500 transition-colors
+font-display font-semibold text-lg
+mt-2.5 text-sm text-slate-450 leading-relaxed
+grid lg:grid-cols-2 gap-16
+Government Subsidy
+text-3xl sm:text-4xl font-bold text-ice-50 max-w-lg
+PM Surya Ghar Muft Bijli Yojana — subsidy slabs
+mt-5 text-ice-100/70 max-w-lg leading-relaxed
+JSMI is a registered vendor of the PM-SGMBY scheme. Subsidy is credited directly to your Aadhaar-linked bank account once installation and net-metering are complete.
+mt-10 space-y-4
+flex items-center justify-between glass rounded-2xl px-6 py-5
+font-display font-semibold text-ice-50
+font-mono text-electric-300 text-lg font-semibold
+glass rounded-3xl p-8
+text-xs font-mono uppercase tracking-widest text-electric-300 mb-6
+Documents required
+flex items-start gap-3 text-ice-100/85
+mt-1 h-4 w-4 shrink-0 text-sun-400
+text-sm sm:text-base
+Solar Packages
+flex flex-wrap items-end justify-between gap-6
+text-3xl sm:text-4xl font-bold max-w-xl
+Compare systems by capacity, price & savings
+text-sm text-slate-450 max-w-sm
+Pricing and generation figures are from JSMI's current rate card. Subsidy shown is the central government amount for 3–10 kW systems. Savings are indicative, based on an assumed tariff of ₹
+mt-12 flex gap-3 overflow-x-auto pb-2 -mx-1 px-1
+bg-royal-600 text-white shadow-glow
+bg-white text-navy-800 border border-navy-900/10 hover:border-royal-500/40
+mt-8 grid lg:grid-cols-[1.1fr_1fr] gap-8
+grid grid-cols-2 gap-4
+border-royal-500 bg-royal-600/[0.04]
+border-navy-900/10 bg-white hover:border-royal-500/30
+font-mono text-sm text-slate-450
+font-display text-xl font-bold mt-1
+after subsidy
+System Capacity
+Price (before subsidy)
+Price (after subsidy)
+Estimated Generation
+Indicative Monthly Savings
+Indicative Annual Savings
+Suitable Bill Range
+rounded-3xl bg-navy-900 text-ice-50 p-8 sm:p-10 shadow-glass relative overflow-hidden
+absolute -top-24 -right-24 h-64 w-64 rounded-full bg-electric-500/20 blur-3xl
+font-mono text-xs uppercase tracking-widest text-electric-300
+mt-3 font-display text-4xl font-bold
+text-sm text-ice-100/60 mt-1
+effective price after government subsidy
+mt-8 divide-y divide-white/10 relative
+flex items-center justify-between py-3 text-sm
+text-ice-100/60
+font-mono font-medium text-ice-50
+mt-8 inline-flex w-full items-center justify-center rounded-full bg-sun-500 hover:bg-sun-600 transition-colors text-white font-semibold px-6 py-3.5
+Enquire About 
+/assets/installations/install-1.jpg
+JSMI installation team member at a residential inverter and meter panel, Patna
+/assets/installations/install-2.jpg
+Rooftop solar array installed by JSMI, Patna
+/assets/installations/install-3.jpg
+Night-time rooftop solar mounting structure installed by JSMI
+/assets/installations/install-4.jpg
+JSMI technician beside an installed solar inverter setup
+Large commercial rooftop solar installation walkway, Patna
+Commercial rooftop solar array inspection by JSMI engineer
+/assets/installations/install-7.jpg
+Elevated rooftop solar mounting structure over a water tank
+Installation gallery
+mt-4 text-slate-450 max-w-xl
+A look at real rooftop solar installations completed by JSMI across Patna.
+mt-12 grid grid-cols-2 sm:grid-cols-3 auto-rows-[160px] sm:auto-rows-[200px] gap-4
+col-span-2 sm:col-span-1
+h-full w-full object-cover transition-transform duration-500 group-hover:scale-110
+absolute inset-0 bg-navy-950/0 group-hover:bg-navy-950/30 transition-colors duration-300
+absolute bottom-3 right-3 h-8 w-8 rounded-full bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity
+fixed inset-0 z-[100] bg-navy-950/92 backdrop-blur-md flex items-center justify-center p-6
+absolute top-6 right-6 text-ice-50 h-10 w-10 rounded-full bg-white/10 flex items-center justify-center
+absolute left-4 sm:left-8 text-ice-50 h-11 w-11 rounded-full bg-white/10 flex items-center justify-center
+Previous image
+absolute right-4 sm:right-8 text-ice-50 h-11 w-11 rounded-full bg-white/10 flex items-center justify-center
+max-h-[85vh] max-w-[92vw] rounded-xl object-contain shadow-glass
+Accreditation
+ channel partner
+, Patna, is certified as an Authorised Channel Partner of 
+— India's No.1 solar rooftop company — under registration 
+, valid till 
+mt-8 space-y-3 font-mono text-sm
+Registration No.
+absolute -inset-4 rounded-3xl bg-gradient-to-br from-electric-500/20 to-sun-500/10 blur-2xl
+relative rounded-2xl overflow-hidden shadow-glass border border-white/10
+/assets/certificates/tata-power-solar-cp.jpg
+Tata Power Solar Certificate of Authorised Channel Partner issued to Jyotirlinga Shivaay Mahakaleshwar Infra Pvt Ltd
+w-full h-auto
+flex items-center gap-3 text-ice-100/80
+text-electric-300/80 uppercase text-xs tracking-widest w-32 shrink-0
+Easy financing, real bank tie-ups
+mt-14 grid lg:grid-cols-[1fr_1.1fr] gap-10
+flex items-start gap-3 rounded-2xl bg-white border border-navy-900/[0.06] p-5 shadow-sm
+mt-1 h-2 w-2 rounded-full bg-sun-500 shrink-0
+text-sm sm:text-base text-navy-800
+rounded-3xl bg-navy-900 p-8 sm:p-10
+Government bank tie-ups
+grid grid-cols-1 sm:grid-cols-2 gap-3
+rounded-xl glass px-4 py-3.5 text-sm text-ice-50 font-medium
+absolute inset-0 bg-white/10
+absolute inset-y-0 w-1/3 bg-gradient-to-r from-transparent via-sun-500 to-electric-400
+text-3xl sm:text-4xl font-bold text-ice-50 max-w-xl
+From site visit to switched-on solar
+mt-16 relative
+hidden lg:block absolute top-6 left-0 right-0
+grid lg:grid-cols-6 gap-8 lg:gap-4
+h-12 w-12 rounded-full bg-navy-800 border border-electric-400/30 flex items-center justify-center font-mono font-semibold text-electric-300
+mt-5 font-display font-semibold text-ice-50
+mt-2 text-sm text-ice-100/65 leading-relaxed
+Domestic and commercial rooftop solar systems completed across Patna to date.
+Authorised channel partner
+PM-SGMBY registered vendor
+Empanelled to deliver the central government rooftop solar subsidy scheme.
+7 government bank tie-ups
+Loan facilitation with PNB, SBI, Canara, Indian Bank, BoM, Union Bank and BoB.
+Why Bihar Trusts JSMI
+Credentials that back every installation
+mt-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-6
+rounded-2xl bg-white border border-navy-900/[0.06] p-7 shadow-sm
+font-display text-xl font-bold text-royal-600
+mt-3 text-sm text-slate-450 leading-relaxed
+Common questions
+mt-12 max-w-3xl divide-y divide-white/10
+w-full flex items-center justify-between gap-6 py-6 text-left
+font-display font-medium text-ice-50 text-base sm:text-lg
+overflow-hidden
+pb-6 text-ice-100/70 leading-relaxed max-w-2xl
+grid lg:grid-cols-2 gap-14
+text-3xl sm:text-4xl font-bold max-w-lg
+Talk to our solar team
+mt-5 text-slate-450 max-w-md leading-relaxed
+Reach out for a free consultation, or share your latest electricity bill on WhatsApp to get a quick capacity recommendation.
+mt-10 space-y-5
+text-xs font-mono uppercase tracking-widest text-slate-450 mb-2
+text-navy-800
+inline-flex items-center gap-1.5 mt-2 text-sm font-semibold text-royal-600 hover:text-sun-500 transition-colors
+Open in Google Maps
+rounded-full border border-navy-900/10 bg-white px-4 py-2 text-sm font-mono font-medium text-navy-800 hover:border-royal-500/40 transition-colors
+inline-flex items-center gap-2 rounded-full bg-sun-500 hover:bg-sun-600 transition-colors text-white font-semibold px-6 py-3
+text-sm font-mono font-medium text-navy-800 hover:text-royal-600 transition-colors break-all
+Free Consultation Request
+10-digit mobile number
+mt-8 w-full rounded-full bg-sun-500 hover:bg-sun-600 transition-colors text-white font-semibold px-6 py-3.5
+Send via WhatsApp
+mt-4 text-xs text-ice-100/50
+Submitting opens WhatsApp with your details pre-filled to send to our team.
+text-xs text-ice-100/60 mb-1.5 block
+w-full rounded-xl bg-white/[0.06] border border-white/10 px-4 py-3 text-ice-50 placeholder:text-ice-100/30 focus:outline-none focus:ring-2 focus:ring-electric-400/50 focus:border-transparent transition-shadow
+#certificates
+Installation Process
+bg-navy-950 text-ice-100/70 pt-16
+container-px mx-auto max-w-7xl
+grid sm:grid-cols-2 lg:grid-cols-5 gap-10 pb-12
+lg:col-span-2
+flex items-center gap-3
+font-display font-bold text-ice-50 text-lg
+mt-4 text-sm leading-relaxed max-w-xs
+ — registered vendor of PM Surya Ghar Muft Bijli Yojana, authorised Tata Power Solar channel partner in Patna, Bihar.
+text-xs font-mono uppercase tracking-widest text-ice-100/40 mb-4
+text-sm hover:text-electric-300 transition-colors
+py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ice-100/40
+ Jyotirlinga Shivaay Mahakaleshwar Infra Pvt. Ltd. All rights reserved.
+flex flex-wrap items-center gap-x-5 gap-y-2
+fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] shadow-lg shadow-black/20
+Chat with JSMI on WhatsApp
+absolute inset-0 rounded-full bg-[#25D366] animate-ping opacity-30

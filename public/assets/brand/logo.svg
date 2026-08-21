@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF9900" />
+      <stop offset="100%" stop-color="#FF5500" />
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00AEEF" />
+      <stop offset="100%" stop-color="#0072BC" />
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00A651" />
+      <stop offset="100%" stop-color="#007A3D" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background for rendering clean everywhere -->
+  <rect width="500" height="500" rx="40" fill="#FFFFFF"/>
+
+  <!-- TOP-LEFT RADIATING SUNBURST -->
+  <g transform="translate(140, 150)">
+    <!-- Sun Rays -->
+    <path d="M 0,0 L -110,-110 M 0,0 L -140,-75 M 0,0 L -155,-35 M 0,0 L -160,10 M 0,0 L -150,55 M 0,0 L -125,95 M 0,0 L -90,130 M 0,0 L -75,-140 M 0,0 L -30,-155 M 0,0 L 15,-160 M 0,0 L 60,-150 M 0,0 L 100,-125" 
+          stroke="#F58220" stroke-width="8" stroke-linecap="round" />
+    <!-- Sun Ray Triangles for authentic burst look -->
+    <polygon points="0,0 -130,-115 -105,-130" fill="#F58220" />
+    <polygon points="0,0 -150,-70 -135,-90" fill="#F58220" />
+    <polygon points="0,0 -160,-20 -155,-45" fill="#F58220" />
+    <polygon points="0,0 -155,30 -160,0" fill="#F58220" />
+    <polygon points="0,0 -135,80 -150,50" fill="#F58220" />
+    <polygon points="0,0 -90,-145 -115,-135" fill="#F58220" />
+    <polygon points="0,0 -40,-160 -65,-155" fill="#F58220" />
+    <polygon points="0,0 10,-165 -15,-165" fill="#F58220" />
+    <polygon points="0,0 60,-155 35,-162" fill="#F58220" />
+    <!-- Inner Sun Core -->
+    <circle cx="0" cy="0" r="45" fill="url(#sunGrad)" />
+  </g>
+
+  <!-- MAIN GREEN CIRCULAR ARC -->
+  <path d="M 170 170 A 155 155 0 1 1 310 435" fill="none" stroke="#00A651" stroke-width="22" stroke-linecap="round" />
+
+  <!-- SOLAR PANEL GRID (3x3 PERSPECTIVE GRID IN BLUE) -->
+  <g transform="translate(250, 230)">
+    <!-- Solar panel frame base -->
+    <polygon points="-70,-60 70,-60 100,10 -100,10" fill="none" stroke="#00AEEF" stroke-width="3" />
+    <!-- 3x3 Solar Cells -->
+    <!-- Row 1 -->
+    <polygon points="-64,-55 -23,-55 -31,-35 -69,-35" fill="url(#panelGrad)" stroke="#FFFFFF" stroke-width="2" />
+    <polygon points="-18,-55 18,-55 13,-35 -26,-35" fill="url(#panelGrad)" stroke="#FFFFFF" stroke-width="2" />
+    <polygon points="23,-55 64,-55 69,-35 18,-35" fill="url(#panelGrad)" stroke="#FFFFFF" stroke-width="2" />
+    <!-- Row 2 -->
+    <polygon points="-71,-32 -33,-32 -43,-10 -79,-10" fill="url(#panelGrad)" stroke="#FFFFFF" stroke-width="2" />
+    <polygon points="-28,-32 28,-32 23,-10 -38,-10" fill="url(#panelGrad)" stroke="#FFFFFF" stroke-width="2" />
+    <polygon points="33,-32 71,-32 79,-10 28,-10" fill="url(#panelGrad)" stroke="#FFFFFF" stroke-width="2" />
+    <!-- Row 3 -->
+    <polygon points="-81,-7 -45,-7 -57,17 -92,17" fill="url(#panelGrad)" stroke="#FFFFFF" stroke-width="2" />
+    <polygon points="-40,-7 40,-7 33,17 -52,17" fill="url(#panelGrad)" stroke="#FFFFFF" stroke-width="2" />
+    <polygon points="45,-7 81,-7 92,17 40,17" fill="url(#panelGrad)" stroke="#FFFFFF" stroke-width="2" />
+  </g>
+
+  <!-- CENTER BRAND TEXT: O.G. POWERS -->
+  <text x="250" y="325" 
+        text-anchor="middle" 
+        fill="#E31E24" 
+        font-family="Arial, Helvetica, sans-serif" 
+        font-weight="900" 
+        font-size="46" 
+        letter-spacing="1">O.G. POWERS</text>
+
+  <!-- BOTTOM GREEN LEAF SWOOSH -->
+  <path d="M 180 375 C 230 460, 360 450, 380 380 C 310 420, 230 410, 180 375 Z" fill="url(#leafGrad)" />
+</svg>
